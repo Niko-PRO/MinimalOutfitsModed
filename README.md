@@ -2,7 +2,7 @@
 
 **English** | [Русский](README.ru.md)
 
-A native Tequila mod for GTA VI (`1.0.2.1`) that toggles Jason and Lucia between dressed and undressed with a single key. The mod is packaged as a native `.dll` for Tequila's `mods` folder and carries its own VISE Luau runtime inside the mod folder.
+A native Tequila mod for Game VI (`1.0.2.1`) that toggles Jason and Lucia between dressed and undressed with a single key. The mod is packaged as a native `.dll` for Tequila's `mods` folder and carries its own VISE Luau runtime inside the mod folder.
 
 > Unofficial fan-made mod for offline single-player. Not affiliated with Rockstar Games or Take-Two Interactive. No game files are included.
 
@@ -12,7 +12,7 @@ A native Tequila mod for GTA VI (`1.0.2.1`) that toggles Jason and Lucia between
 - **NPC stripping is disabled** — only the two protagonists are affected.
 - **Accessories stay on** — holsters, glasses/shades/goggles, hats/caps/helmets/bandanas, masks, headphones, body armor/vests, watches, bracelets, necklaces, rings, and jewellery are never removed.
 - **Complete strip** — socks, shoes, shirts, pants, underwear, etc. are removed; no fallback garment is kept.
-- **Game re-dress is handled** — if GTA re-adds default shirt/pants (for example when equipping glasses or headphones on a bare character), the watchdog removes those clothes again without touching protected accessories.
+- **Game re-dress is handled** — if Game re-adds default shirt/pants (for example when equipping glasses or headphones on a bare character), the watchdog removes those clothes again without touching protected accessories.
 - **Save-safe restore** — restoring rebuilds the stripped look, syncs the persistent character (`PERSCHAR`), and keeps a guard snapshot. If the game is closed before the restored outfit is saved, the next launch repairs the missing clothes automatically.
 - **Swap-safe** — F12 and the watchdog ignore frames while Jason/Lucia are swapping, and each restore is checked against the real character identity.
 - **Native Tequila entry** — `MinimalOutfits.dll` is loaded by Tequila's native mod loader and starts its bundled VISE runtime from `mods\MinimalOutfits\`.
@@ -28,7 +28,7 @@ Only plain **F12** is active. `Shift+F12`, `Ctrl+F12`, `Alt+F12`, and `F11` do n
 ## Requirements
 
 - Windows 10/11 x64.
-- GTA VI PC build **1.0.2.1**.
+- Game VI PC build **1.0.2.1**.
 - **Tequila 0.8.0 or newer** (verified with Tequila 0.8.0; classic engine).
 - A legal copy of the game. Offline story mode only.
 
