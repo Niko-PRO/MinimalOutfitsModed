@@ -1,4 +1,4 @@
-# Minimal Outfits Moded — Native Tequila Mod
+# Minimal Outfits — Native Tequila Mod
 
 **English** | [Русский](README.ru.md)
 
